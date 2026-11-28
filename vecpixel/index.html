@@ -62,29 +62,19 @@
       <div class="sec-head">
         <p class="eyebrow" lang="en">Before / After</p>
         <h2 id="compare-title"><span class="zh">小圖放大，細節要撐得住</span><span class="en" lang="en">Small image, big print: the details have to hold up</span></h2>
-        <!-- W1: when the real app output lands, replace the two intro sentences below with:
-             zh: 一般的放大只會把像素拉糊。拖動滑桿，比較原圖用一般方式放大 4 倍的樣子，和向素 AI 實際放大的結果。
-             en: Plain upscaling just smears pixels. Drag the slider to compare a 4× plain enlargement with VecPixel AI's actual output. -->
-        <p class="zh">一般的放大只會把像素拉糊。拖動滑桿，比較原圖用一般方式放大 4 倍的樣子，和清晰細節應有的樣子。</p>
-        <p class="en" lang="en">Plain upscaling just smears pixels. Drag the slider to compare a 4× plain enlargement with what crisp detail should look like.</p>
+        <p class="zh">一般的放大只會把像素拉糊。拖動滑桿，比較原圖用一般方式放大 4 倍的樣子，和向素 AI 實際放大的結果。</p>
+        <p class="en" lang="en">Plain upscaling just smears pixels. Drag the slider to compare a 4× plain enlargement with VecPixel AI's actual output.</p>
       </div>
       <figure class="ba-fig">
-        <!-- W1 swap: replace img/ba-after.webp with the real Photo-model output of the same 160×200 px region
-             (same pixel size as img/ba-before.webp, 560×700), then update the strings marked "W1" in this figure:
-             .after alt  -> 右：向素 AI「一般照片」模型實際輸出（同一區域）。Right: actual VecPixel AI output (Photo model), same area.
-             range label -> 比較滑桿：左為原圖（放大前），右為向素 AI 實際輸出 Comparison slider: left original, right VecPixel AI output
-             .tag.r      -> zh: 向素 AI 輸出 / en: VecPixel AI output
-             figcaption  -> zh: 左：640×800 輸入圖中的 160×200 像素局部，以一般雙三次插值放大 4 倍。右：向素 AI「一般照片」模型實際輸出。
-                            en: Left: a 160×200 px crop of a 640×800 input, enlarged 4× with plain bicubic. Right: actual VecPixel AI output (Photo model). -->
         <div class="ba">
-          <img class="after" src="img/ba-after.webp" width="560" height="700" alt="示意：同一區域的高解析參考照片，蝴蝶翅膀紋理清晰。Illustration: high-resolution reference photo of the same area, with sharp wing detail.">
+          <img class="after" src="img/ba-after.webp" width="560" height="700" alt="右：向素 AI「一般照片」模型實際輸出（同一區域）。Right: actual VecPixel AI output (Photo model), same area.">
           <img class="before" src="img/ba-before.webp" width="560" height="700" alt="原圖（放大前）：160×200 像素局部以一般雙三次插值放大，邊緣模糊。Original: a 160×200 px crop enlarged with plain bicubic, blurry edges.">
-          <input type="range" min="0" max="100" value="50" aria-label="比較滑桿：左為原圖（放大前），右為示意 Comparison slider: left original, right illustration">
+          <input type="range" min="0" max="100" value="50" aria-label="比較滑桿：左為原圖（放大前），右為向素 AI 實際輸出 Comparison slider: left original, right VecPixel AI output">
           <span class="handle" aria-hidden="true"></span>
           <span class="tag l" aria-hidden="true"><span class="zh">原圖（放大前）</span><span class="en" lang="en">Original, bicubic 4×</span></span>
-          <span class="tag r" aria-hidden="true"><span class="zh">示意</span><span class="en" lang="en">Illustration (reference photo)</span></span>
+          <span class="tag r" aria-hidden="true"><span class="zh">向素 AI 輸出</span><span class="en" lang="en">VecPixel AI output</span></span>
         </div>
-        <figcaption class="ba-note"><span class="zh">左：640×800 輸入圖中的 160×200 像素局部，以一般雙三次插值放大 4 倍。右：同一區域取自高解析原始照片的參考影像，用來示意清晰細節的樣子，<strong>並非 App 的實際輸出</strong>。</span><span class="en" lang="en">Left: a 160×200 px crop of a 640×800 input, enlarged 4× with plain bicubic. Right: the same area from the high-resolution original photo, shown as an illustration of crisp detail — <strong>not the app's actual output</strong>.</span></figcaption>
+        <figcaption class="ba-note"><span class="zh">左：640×800 輸入圖中的 160×200 像素局部，以一般雙三次插值放大 4 倍。右：向素 AI「一般照片」模型實際輸出（A4 300 DPI 檔案的同一區域）。</span><span class="en" lang="en">Left: a 160×200 px crop of a 640×800 input, enlarged 4× with plain bicubic. Right: actual VecPixel AI output (Photo model), the same area of the A4 300 DPI file.</span></figcaption>
         <p class="credit"><span class="zh">蝴蝶照片：<a href="https://commons.wikimedia.org/wiki/File:Eastern_tiger_swallowtail_butterfly_on_rhododendron_flowers,_May_2025.jpg" rel="noopener noreferrer">Peter Cooper Jr.，CC0</a></span><span class="en" lang="en">Butterfly photo: <a href="https://commons.wikimedia.org/wiki/File:Eastern_tiger_swallowtail_butterfly_on_rhododendron_flowers,_May_2025.jpg" rel="noopener noreferrer">Peter Cooper Jr., CC0</a> (Wikimedia Commons)</span></p>
       </figure>
     </div>
