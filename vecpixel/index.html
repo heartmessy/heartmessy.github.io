@@ -6,25 +6,30 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>向素 AI | VecPixel AI — 裝置端放大，清晰如印</title>
-<meta name="description" content="向素 AI：在手機上把圖片放大到 300 DPI 印刷尺寸，全程離線、不上傳。VecPixel AI: on-device upscaling to print sizes, fully offline.">
+<meta name="description" content="向素 AI：在手機上把圖片放大到印刷尺寸（A4、A3 300 DPI），全程離線、不上傳。VecPixel AI: on-device upscaling to print sizes, fully offline.">
 <meta name="theme-color" content="#164A96">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="../assets/icon-192.png">
 <link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js"></script>
 </head>
 <body>
-<a class="skip" href="#main">跳到主要內容 <span lang="en">Skip to content</span></a>
+<a class="skip" href="#main"><span class="zh">跳到主要內容</span><span class="en" lang="en">Skip to content</span></a>
 
 <header class="topbar">
   <div class="wrap">
     <a class="brand" href="./"><img class="tile" src="../assets/favicon.svg" alt="" width="32" height="32">向素 AI <small lang="en">VecPixel AI</small></a>
     <nav class="nav" aria-label="主選單 Main">
-      <a href="#compare">對比</a>
-      <a href="#features">功能</a>
-      <a href="privacy/">隱私</a>
-      <a href="../">Heartmessy</a>
+      <a class="wide" href="#compare"><span class="zh">對比</span><span class="en" lang="en">Compare</span></a>
+      <a class="wide" href="#features"><span class="zh">功能</span><span class="en" lang="en">Features</span></a>
+      <a href="privacy/"><span class="zh">隱私</span><span class="en" lang="en">Privacy</span></a>
+      <a class="wide" href="../" lang="en">Heartmessy</a>
     </nav>
+    <div class="lang" role="group" aria-label="語言 Language">
+      <button type="button" data-set-lang="zh" aria-pressed="true" lang="zh-Hant">中文</button>
+      <button type="button" data-set-lang="en" aria-pressed="false" lang="en">EN</button>
+    </div>
   </div>
 </header>
 
@@ -33,10 +38,11 @@
     <div class="wrap">
       <div class="hero-grid">
         <div>
-          <p class="pill"><span class="dot" aria-hidden="true"></span><span>即將在 Google Play 推出 <span class="en" lang="en">· Coming soon to Google Play</span></span></p>
-          <h1 id="hero-title">向素 AI<span class="en" lang="en">VecPixel AI</span></h1>
-          <p class="tagline">裝置端放大，清晰如印<span class="en" lang="en">On-device upscaling, crisp as print</span></p>
-          <p class="lead">把手機裡的小圖，放大成 300 DPI 的印刷尺寸——全程離線，圖片不離開你的手機。<span class="en" lang="en">Turn small images into 300 DPI print sizes, entirely offline. Your pictures never leave your phone.</span></p>
+          <p class="pill"><span class="dot" aria-hidden="true"></span><span><span class="zh">免費封閉測試中</span><span class="en" lang="en">Free closed test</span></span></p>
+          <h1 id="hero-title"><span class="zh">向素 AI</span><span class="en" lang="en">VecPixel AI</span></h1>
+          <p class="tagline"><span class="zh">裝置端放大，清晰如印</span><span class="en" lang="en">On-device upscaling, crisp as print</span></p>
+          <p class="lead"><span class="zh">把手機裡的小圖，放大成 A4、A3 300 DPI 等印刷尺寸——全程離線，圖片不離開你的手機。</span><span class="en" lang="en">Turn small images into print sizes such as A4 and A3 at 300 DPI, entirely offline. Your pictures never leave your phone.</span></p>
+          <a class="btn ghost" href="#compare"><span class="zh">看前後對比</span><span class="en" lang="en">See before &amp; after</span> <span aria-hidden="true">↓</span></a>
         </div>
         <div class="hero-mark" aria-hidden="true">
           <svg viewBox="16 22 76 68" focusable="false">
@@ -55,22 +61,32 @@
     <div class="wrap ba-layout">
       <div class="sec-head">
         <p class="eyebrow" lang="en">Before / After</p>
-        <h2 id="compare-title">小圖放大，細節要撐得住<span class="en" lang="en">Small image, big print: the details have to hold up</span></h2>
-        <p>一般的放大只會把像素拉糊。拖動滑桿，比較原圖用一般方式放大 4 倍的樣子，和清晰細節應有的樣子。</p>
-        <p lang="en">Plain upscaling just smears pixels. Drag the slider to compare a 4× plain enlargement with what crisp detail should look like.</p>
+        <h2 id="compare-title"><span class="zh">小圖放大，細節要撐得住</span><span class="en" lang="en">Small image, big print: the details have to hold up</span></h2>
+        <!-- W1: when the real app output lands, replace the two intro sentences below with:
+             zh: 一般的放大只會把像素拉糊。拖動滑桿，比較原圖用一般方式放大 4 倍的樣子，和向素 AI 實際放大的結果。
+             en: Plain upscaling just smears pixels. Drag the slider to compare a 4× plain enlargement with VecPixel AI's actual output. -->
+        <p class="zh">一般的放大只會把像素拉糊。拖動滑桿，比較原圖用一般方式放大 4 倍的樣子，和清晰細節應有的樣子。</p>
+        <p class="en" lang="en">Plain upscaling just smears pixels. Drag the slider to compare a 4× plain enlargement with what crisp detail should look like.</p>
       </div>
-      <div>
+      <figure class="ba-fig">
+        <!-- W1 swap: replace img/ba-after.webp with the real Photo-model output of the same 160×200 px region
+             (same pixel size as img/ba-before.webp, 560×700), then update the strings marked "W1" in this figure:
+             .after alt  -> 右：向素 AI「一般照片」模型實際輸出（同一區域）。Right: actual VecPixel AI output (Photo model), same area.
+             range label -> 比較滑桿：左為原圖（放大前），右為向素 AI 實際輸出 Comparison slider: left original, right VecPixel AI output
+             .tag.r      -> zh: 向素 AI 輸出 / en: VecPixel AI output
+             figcaption  -> zh: 左：640×800 輸入圖中的 160×200 像素局部，以一般雙三次插值放大 4 倍。右：向素 AI「一般照片」模型實際輸出。
+                            en: Left: a 160×200 px crop of a 640×800 input, enlarged 4× with plain bicubic. Right: actual VecPixel AI output (Photo model). -->
         <div class="ba">
           <img class="after" src="img/ba-after.webp" width="560" height="700" alt="示意：同一區域的高解析參考照片，蝴蝶翅膀紋理清晰。Illustration: high-resolution reference photo of the same area, with sharp wing detail.">
           <img class="before" src="img/ba-before.webp" width="560" height="700" alt="原圖（放大前）：160×200 像素局部以一般雙三次插值放大，邊緣模糊。Original: a 160×200 px crop enlarged with plain bicubic, blurry edges.">
           <input type="range" min="0" max="100" value="50" aria-label="比較滑桿：左為原圖（放大前），右為示意 Comparison slider: left original, right illustration">
           <span class="handle" aria-hidden="true"></span>
-          <span class="tag l" aria-hidden="true">原圖（放大前）<span lang="en">Original, bicubic 4×</span></span>
-          <span class="tag r" aria-hidden="true">示意<span lang="en"> Illustration (reference photo)</span></span>
+          <span class="tag l" aria-hidden="true"><span class="zh">原圖（放大前）</span><span class="en" lang="en">Original, bicubic 4×</span></span>
+          <span class="tag r" aria-hidden="true"><span class="zh">示意</span><span class="en" lang="en">Illustration (reference photo)</span></span>
         </div>
-        <p class="ba-note">左：640×800 輸入圖中的 160×200 像素局部，以一般雙三次插值放大 4 倍。右：同一區域取自高解析原始照片的參考影像，用來示意清晰細節的樣子，<strong>並非 App 的實際輸出</strong>。<span class="en" lang="en">Left: a 160×200 px crop of a 640×800 input, enlarged 4× with plain bicubic. Right: the same area from the high-resolution original photo, shown as an illustration of crisp detail — <strong>not the app's actual output</strong>.</span></p>
-        <p class="credit">蝴蝶照片：<a href="https://commons.wikimedia.org/wiki/File:Eastern_tiger_swallowtail_butterfly_on_rhododendron_flowers,_May_2025.jpg" rel="noopener noreferrer">Peter Cooper Jr.，CC0</a> <span lang="en">· Butterfly photo: Peter Cooper Jr., CC0 (Wikimedia Commons)</span></p>
-      </div>
+        <figcaption class="ba-note"><span class="zh">左：640×800 輸入圖中的 160×200 像素局部，以一般雙三次插值放大 4 倍。右：同一區域取自高解析原始照片的參考影像，用來示意清晰細節的樣子，<strong>並非 App 的實際輸出</strong>。</span><span class="en" lang="en">Left: a 160×200 px crop of a 640×800 input, enlarged 4× with plain bicubic. Right: the same area from the high-resolution original photo, shown as an illustration of crisp detail — <strong>not the app's actual output</strong>.</span></figcaption>
+        <p class="credit"><span class="zh">蝴蝶照片：<a href="https://commons.wikimedia.org/wiki/File:Eastern_tiger_swallowtail_butterfly_on_rhododendron_flowers,_May_2025.jpg" rel="noopener noreferrer">Peter Cooper Jr.，CC0</a></span><span class="en" lang="en">Butterfly photo: <a href="https://commons.wikimedia.org/wiki/File:Eastern_tiger_swallowtail_butterfly_on_rhododendron_flowers,_May_2025.jpg" rel="noopener noreferrer">Peter Cooper Jr., CC0</a> (Wikimedia Commons)</span></p>
+      </figure>
     </div>
   </section>
 
@@ -78,32 +94,32 @@
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow" lang="en">Features</p>
-        <h2 id="features-title">為印刷而生的放大工具<span class="en" lang="en">An upscaler made for print</span></h2>
+        <h2 id="features-title"><span class="zh">為印刷而生的放大工具</span><span class="en" lang="en">An upscaler made for print</span></h2>
       </div>
       <div class="cards">
         <article class="card">
           <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 15h6M9 18h3"/></svg></div>
-          <h3>300 DPI 印刷尺寸<span class="en" lang="en">Print-ready sizes</span></h3>
-          <p>A4、A3、B2、X 展架或自訂尺寸，直式橫式都行，輸出像素自動算好。</p>
-          <p lang="en">A4, A3, B2, roll-up banner or custom; portrait or landscape. Output pixels are worked out for you.</p>
+          <h3><span class="zh">印刷尺寸</span><span class="en" lang="en">Print sizes</span></h3>
+          <p class="zh">A4、A3（300 DPI）、B2（200 DPI）、X 展架 80×200 cm（150 DPI）或自訂尺寸，直式橫式都行，輸出像素自動算好。</p>
+          <p class="en" lang="en">A4, A3 (300 DPI), B2 (200 DPI), X-banner 80×200 cm (150 DPI) or custom; portrait or landscape. Output pixels are worked out for you.</p>
         </article>
         <article class="card t2">
           <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5a15 15 0 0 1 5-3"/><path d="M22 8.5A15 15 0 0 0 11 4.6"/><path d="M5 12a10 10 0 0 1 3.5-2.2"/><path d="M19 12a10 10 0 0 0-4.7-2.4"/><path d="M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/><path d="M3 3l18 18"/></svg></div>
-          <h3>全程離線<span class="en" lang="en">Fully offline</span></h3>
-          <p>App 沒有網路權限，放大運算完全在手機上進行，圖片不會上傳。</p>
-          <p lang="en">No internet permission. Upscaling runs entirely on your phone; images are never uploaded.</p>
+          <h3><span class="zh">全程離線</span><span class="en" lang="en">Fully offline</span></h3>
+          <p class="zh">App 沒有網路權限，放大運算完全在手機上進行，圖片不會上傳。</p>
+          <p class="en" lang="en">No internet permission. Upscaling runs entirely on your phone; images are never uploaded.</p>
         </article>
         <article class="card t3">
           <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div>
-          <h3>照片與插畫模型<span class="en" lang="en">Photo &amp; illustration models</span></h3>
-          <p>一般照片、插畫動漫各有適合的模型；可存成 PNG（原始畫質）或 JPEG。</p>
-          <p lang="en">Pick a model for photos or for illustrations and anime; save as PNG (original quality) or JPEG.</p>
+          <h3><span class="zh">照片與插畫模型</span><span class="en" lang="en">Photo &amp; illustration models</span></h3>
+          <p class="zh">一般照片、插畫動漫各有適合的模型；可存成 PNG（原始畫質）或 JPEG。</p>
+          <p class="en" lang="en">Pick a model for photos or for illustrations and anime; save as PNG (original quality) or JPEG.</p>
         </article>
         <article class="card">
           <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2v14a2 2 0 0 0 2 2h14"/><path d="M18 22V8a2 2 0 0 0-2-2H2"/></svg></div>
-          <h3>裁切與前後對比<span class="en" lang="en">Crop &amp; compare</span></h3>
-          <p>先框選要印出的範圍；完成後一鍵切換處理前後，結果存到相簿。</p>
-          <p lang="en">Frame exactly what you want to print, then flip between before and after. Results go to your gallery.</p>
+          <h3><span class="zh">裁切與前後對比</span><span class="en" lang="en">Crop &amp; compare</span></h3>
+          <p class="zh">先框選要印出的範圍；完成後一鍵切換處理前後，結果存到相簿。</p>
+          <p class="en" lang="en">Frame exactly what you want to print, then flip between before and after. Results go to your gallery.</p>
         </article>
       </div>
     </div>
@@ -113,16 +129,16 @@
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow" lang="en">Screenshots</p>
-        <h2 id="screens-title">看看 App 長什麼樣子<span class="en" lang="en">A look inside the app</span></h2>
-        <p class="hint">左右滑動瀏覽 <span lang="en">· Scroll sideways to browse</span></p>
+        <h2 id="screens-title"><span class="zh">看看 App 長什麼樣子</span><span class="en" lang="en">A look inside the app</span></h2>
+        <p class="hint" data-for="shots"><span class="zh">左右滑動瀏覽</span><span class="en" lang="en">Scroll sideways to browse</span></p>
       </div>
-      <div class="shots" tabindex="0" role="region" aria-label="App 截圖 App screenshots">
-        <figure><img src="img/shot-01-home.webp" width="480" height="853" loading="lazy" alt="首頁：選擇圖片，放大到 300 DPI 印刷尺寸"><figcaption>一鍵放大<span class="en" lang="en">One tap</span></figcaption></figure>
-        <figure><img src="img/shot-02-sizes.webp" width="480" height="853" loading="lazy" alt="輸出尺寸：A4、A3、B2、X 展架與自訂，模型與輸出格式選項"><figcaption>印刷尺寸<span class="en" lang="en">Print sizes</span></figcaption></figure>
-        <figure><img src="img/shot-03-crop.webp" width="480" height="853" loading="lazy" alt="裁切構圖：拖曳畫面選好要印出的範圍"><figcaption>裁切構圖<span class="en" lang="en">Crop</span></figcaption></figure>
-        <figure><img src="img/shot-04-compare.webp" width="480" height="853" loading="lazy" alt="完成畫面：切換處理前與處理後"><figcaption>前後對比<span class="en" lang="en">Compare</span></figcaption></figure>
-        <figure><img src="img/shot-05-offline.webp" width="480" height="853" loading="lazy" alt="關於畫面：沒有網路權限、不收集任何資料、圖片不會上傳"><figcaption>全程離線<span class="en" lang="en">Offline</span></figcaption></figure>
-        <figure><img src="img/shot-06-dark.webp" width="480" height="853" loading="lazy" alt="深色模式下的首頁"><figcaption>深色模式<span class="en" lang="en">Dark mode</span></figcaption></figure>
+      <div class="shots" id="shots" tabindex="0" role="region" aria-label="App 截圖 App screenshots">
+        <figure><img src="img/shot-01-home.webp" width="480" height="853" loading="lazy" alt="首頁：選擇圖片與印刷尺寸" data-alt-en="Home: pick an image and a print size"><figcaption><span class="zh">選圖與尺寸</span><span class="en" lang="en">Pick image &amp; size</span></figcaption></figure>
+        <figure><img src="img/shot-02-sizes.webp" width="480" height="853" loading="lazy" alt="輸出尺寸：A4、A3、B2、X 展架與自訂，模型與輸出格式選項" data-alt-en="Output size: A4, A3, B2, X-banner and custom, plus model and format options"><figcaption><span class="zh">印刷尺寸</span><span class="en" lang="en">Print sizes</span></figcaption></figure>
+        <figure><img src="img/shot-03-crop.webp" width="480" height="853" loading="lazy" alt="裁切構圖：拖曳畫面選好要印出的範圍" data-alt-en="Crop: drag to frame the area you want to print"><figcaption><span class="zh">裁切構圖</span><span class="en" lang="en">Crop</span></figcaption></figure>
+        <figure><img src="img/shot-04-compare.webp" width="480" height="853" loading="lazy" alt="完成畫面：切換處理前與處理後" data-alt-en="Result: flip between before and after"><figcaption><span class="zh">前後對比</span><span class="en" lang="en">Compare</span></figcaption></figure>
+        <figure><img src="img/shot-05-offline.webp" width="480" height="853" loading="lazy" alt="關於畫面：沒有網路權限、不收集任何資料、圖片不會上傳" data-alt-en="About: no internet permission, no data collected, images never uploaded"><figcaption><span class="zh">全程離線</span><span class="en" lang="en">Offline</span></figcaption></figure>
+        <figure><img src="img/shot-06-dark.webp" width="480" height="853" loading="lazy" alt="深色模式下的首頁" data-alt-en="Home screen in dark mode"><figcaption><span class="zh">深色模式</span><span class="en" lang="en">Dark mode</span></figcaption></figure>
       </div>
     </div>
   </section>
@@ -130,13 +146,15 @@
   <section class="band tint" id="privacy" aria-labelledby="privacy-title">
     <div class="wrap">
       <div class="promise">
-        <h2 id="privacy-title">你的圖片，只留在你的手機<span class="en" lang="en">Your images stay on your phone</span></h2>
+        <h2 id="privacy-title"><span class="zh">你的圖片，只留在你的手機</span><span class="en" lang="en">Your images stay on your phone</span></h2>
         <ul class="checks">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB382" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><span>沒有網路權限<span class="en" lang="en">No internet permission</span></span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB382" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><span>不收集任何資料<span class="en" lang="en">No data collected</span></span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB382" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><span>圖片不會上傳<span class="en" lang="en">Images are never uploaded</span></span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB382" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><span><span class="zh">沒有網路權限</span><span class="en" lang="en">No internet permission</span></span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB382" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><span><span class="zh">不收集任何資料</span><span class="en" lang="en">No data collected</span></span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB382" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><span><span class="zh">圖片不會上傳</span><span class="en" lang="en">Images are never uploaded</span></span></li>
         </ul>
-        <a class="btn light" href="privacy/">閱讀隱私權政策 <span class="en" lang="en">Privacy Policy</span> <span aria-hidden="true">→</span></a>
+        <p class="verify"><span class="zh">套件名稱 com.heartmessy.vecpixel。App 沒有宣告網路（INTERNET）權限，Android 系統不會讓它連上網路。</span><span class="en" lang="en">Package name com.heartmessy.vecpixel. The app does not declare the INTERNET permission, so Android won't let it connect to the network.</span></p>
+        <p class="maker"><span class="zh">向素 AI 由個人開發者 Heartmessy 製作。</span><span class="en" lang="en">VecPixel AI is made by Heartmessy, an independent developer.</span></p>
+        <a class="btn light" href="privacy/"><span class="zh">閱讀隱私權政策</span><span class="en" lang="en">Read the Privacy Policy</span> <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
@@ -146,12 +164,12 @@
   <div class="wrap">
     <div class="ruler" aria-hidden="true"></div>
     <nav aria-label="頁尾 Footer">
-      <a href="privacy/">隱私權政策 <span lang="en">Privacy Policy</span></a>
-      <a href="../">Heartmessy</a>
-      <a href="https://github.com/heartmessy/heartmessy.github.io/issues">聯絡我們 <span lang="en">Contact</span></a>
+      <a href="privacy/"><span class="zh">隱私權政策</span><span class="en" lang="en">Privacy Policy</span></a>
+      <a href="../" lang="en">Heartmessy</a>
+      <a href="https://github.com/heartmessy/heartmessy.github.io/issues"><span class="zh">聯絡：GitHub Issues（公開）</span><span class="en" lang="en">Contact: GitHub Issues (public)</span></a>
     </nav>
-    <p>© 2026 Heartmessy · 即將在 Google Play 推出 <span lang="en">Coming soon to Google Play</span></p>
-    <p>本站沒有追蹤、分析或第三方資源。字型：IBM Plex Sans（<a href="../assets/fonts/OFL.txt">SIL Open Font License 1.1</a>）。<span lang="en">No tracking, analytics or third-party requests on this site.</span></p>
+    <p>© 2026 Heartmessy · <span class="zh">Google Play 免費封閉測試中</span><span class="en" lang="en">Free closed test on Google Play</span></p>
+    <p><span class="zh">本站沒有追蹤、分析或第三方資源。字型：IBM Plex Sans（<a href="../assets/fonts/OFL.txt">SIL Open Font License 1.1</a>）。</span><span class="en" lang="en">No tracking, analytics or third-party requests on this site. Font: IBM Plex Sans (<a href="../assets/fonts/OFL.txt">SIL Open Font License 1.1</a>).</span></p>
   </div>
 </footer>
 <script src="../assets/compare.js"></script>

@@ -3,24 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Heartmessy</title>
-<meta name="description" content="Heartmessy：小而專注、尊重隱私的 App。Small, focused, privacy-respecting apps.">
+<meta name="description" content="Heartmessy：個人開發者，做小而專注、尊重隱私的 App。An independent developer making small, focused, privacy-respecting apps.">
 <meta name="theme-color" content="#164A96">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js"></script>
 </head>
 <body>
-<a class="skip" href="#main">跳到主要內容 <span lang="en">Skip to content</span></a>
+<a class="skip" href="#main"><span class="zh">跳到主要內容</span><span class="en" lang="en">Skip to content</span></a>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./" lang="en">Heartmessy</a>
+    <nav class="nav" aria-label="主選單 Main">
+      <a href="vecpixel/"><span class="zh">向素 AI</span><span class="en" lang="en">VecPixel AI</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="語言 Language">
+      <button type="button" data-set-lang="zh" aria-pressed="true" lang="zh-Hant">中文</button>
+      <button type="button" data-set-lang="en" aria-pressed="false" lang="en">EN</button>
+    </div>
+  </div>
+</header>
 <main id="main">
   <section class="hero hub-hero on-hero" aria-labelledby="hub-title">
     <div class="wrap">
       <div class="hero-grid">
         <div>
           <h1 id="hub-title"><span class="wordmark" lang="en">Heartmessy<i aria-hidden="true"></i></span></h1>
-          <p class="lead">做小而專注、尊重隱私的 App。<span class="en" lang="en">Small, focused apps that respect your privacy.</span></p>
+          <p class="lead"><span class="zh">個人開發者，做小而專注、尊重隱私的 App。</span><span class="en" lang="en">An independent developer making small, focused apps that respect your privacy.</span></p>
         </div>
       </div>
       <div class="ruler" aria-hidden="true"></div>
@@ -31,16 +44,17 @@
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow" lang="en">Apps</p>
-        <h2 id="apps-title">作品<span class="en" lang="en">Our apps</span></h2>
+        <h2 id="apps-title"><span class="zh">作品</span><span class="en" lang="en">Our apps</span></h2>
       </div>
       <article class="app-card">
         <img class="tile" src="assets/favicon.svg" alt="向素 AI 圖示 VecPixel AI icon" width="96" height="96">
         <div>
-          <h2>向素 AI <span class="chip">即將推出 <span lang="en">Coming soon</span></span><span class="en" lang="en">VecPixel AI</span></h2>
-          <p>裝置端放大，清晰如印。把圖片放大到 300 DPI 印刷尺寸，全程離線、不上傳。<span class="en" lang="en">On-device upscaling, crisp as print. Fully offline; your images never leave your phone.</span></p>
+          <h2><span class="zh">向素 AI</span><span class="en" lang="en">VecPixel AI</span></h2>
+          <p class="chip-row"><span class="chip"><span class="zh">免費封閉測試中</span><span class="en" lang="en">Free closed test</span></span></p>
+          <p><span class="zh">裝置端放大，清晰如印。把圖片放大到印刷尺寸（A4、A3 300 DPI），全程離線、不上傳。</span><span class="en" lang="en">On-device upscaling, crisp as print. Upscale images to print sizes (A4 and A3 at 300 DPI), fully offline; your images never leave your phone.</span></p>
           <div class="links">
-            <a class="btn primary" href="vecpixel/">產品介紹 <span class="en" lang="en">Overview</span></a>
-            <a class="btn outline" href="vecpixel/privacy/">隱私權政策 <span class="en" lang="en">Privacy Policy</span></a>
+            <a class="btn primary" href="vecpixel/"><span class="zh">產品介紹</span><span class="en" lang="en">Overview</span></a>
+            <a class="btn outline" href="vecpixel/privacy/"><span class="zh">隱私權政策</span><span class="en" lang="en">Privacy Policy</span></a>
           </div>
         </div>
       </article>
@@ -51,9 +65,9 @@
   <div class="wrap">
     <div class="ruler" aria-hidden="true"></div>
     <nav aria-label="頁尾 Footer">
-      <a href="https://github.com/heartmessy/heartmessy.github.io/issues">聯絡我們 <span lang="en">Contact</span></a>
+      <a href="https://github.com/heartmessy/heartmessy.github.io/issues"><span class="zh">聯絡：GitHub Issues（公開）</span><span class="en" lang="en">Contact: GitHub Issues (public)</span></a>
     </nav>
-    <p>© 2026 Heartmessy · 本站沒有追蹤、分析或第三方資源。<span lang="en">No tracking, analytics or third-party requests.</span></p>
+    <p>© 2026 Heartmessy · <span class="zh">本站沒有追蹤、分析或第三方資源。</span><span class="en" lang="en">No tracking, analytics or third-party requests.</span></p>
   </div>
 </footer>
 </body>
