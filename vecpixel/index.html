@@ -7,7 +7,24 @@
 <meta name="referrer" content="no-referrer">
 <title>向素 AI | VecPixel AI — 裝置端放大，清晰如印</title>
 <meta name="description" content="向素 AI：在手機上把圖片放大到印刷尺寸（A4、A3 300 DPI），全程離線、不上傳。VecPixel AI: on-device upscaling to print sizes, fully offline.">
-<meta name="theme-color" content="#164A96">
+<meta name="theme-color" content="#0F131A">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Heartmessy">
+<meta property="og:title" content="向素 AI | VecPixel AI — 裝置端放大，清晰如印">
+<meta property="og:description" content="在手機上把圖片放大到印刷尺寸（A4、A3 300 DPI），全程離線、不上傳。VecPixel AI: on-device upscaling to print sizes, fully offline.">
+<meta property="og:url" content="https://heartmessy.github.io/vecpixel/">
+<meta property="og:image" content="https://heartmessy.github.io/assets/og-vecpixel.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="向素 AI VecPixel AI：裝置端放大，清晰如印 On-device upscaling, crisp as print">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="向素 AI | VecPixel AI — 裝置端放大，清晰如印">
+<meta name="twitter:description" content="在手機上把圖片放大到印刷尺寸（A4、A3 300 DPI），全程離線、不上傳。VecPixel AI: on-device upscaling to print sizes, fully offline.">
+<meta name="twitter:image" content="https://heartmessy.github.io/assets/og-vecpixel.png">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="../assets/icon-192.png">
@@ -19,16 +36,22 @@
 
 <header class="topbar">
   <div class="wrap">
-    <a class="brand" href="./"><img class="tile" src="../assets/favicon.svg" alt="" width="32" height="32">向素 AI <small lang="en">VecPixel AI</small></a>
+    <a class="brand" href="./"><img class="tile" src="../assets/favicon.svg" alt="" width="32" height="32"><span class="bt">向素 AI</span> <small lang="en">VecPixel AI</small></a>
     <nav class="nav" aria-label="主選單 Main">
       <a class="wide" href="#compare"><span class="zh">對比</span><span class="en" lang="en">Compare</span></a>
       <a class="wide" href="#features"><span class="zh">功能</span><span class="en" lang="en">Features</span></a>
       <a href="privacy/"><span class="zh">隱私</span><span class="en" lang="en">Privacy</span></a>
       <a class="wide" href="../" lang="en">Heartmessy</a>
     </nav>
-    <div class="lang" role="group" aria-label="語言 Language">
-      <button type="button" data-set-lang="zh" aria-pressed="true" lang="zh-Hant">中文</button>
-      <button type="button" data-set-lang="en" aria-pressed="false" lang="en">EN</button>
+    <div class="toggles">
+      <div class="theme" role="group" aria-label="外觀 Theme">
+        <button type="button" data-set-theme="dark" aria-pressed="true"><span class="zh">暗色</span><span class="en" lang="en">Dark</span></button>
+        <button type="button" data-set-theme="light" aria-pressed="false"><span class="zh">淺色</span><span class="en" lang="en">Light</span></button>
+      </div>
+      <div class="lang" role="group" aria-label="語言 Language">
+        <button type="button" data-set-lang="zh" aria-pressed="true" lang="zh-Hant">中文</button>
+        <button type="button" data-set-lang="en" aria-pressed="false" lang="en">EN</button>
+      </div>
     </div>
   </div>
 </header>
@@ -90,8 +113,8 @@
         <article class="card">
           <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 15h6M9 18h3"/></svg></div>
           <h3><span class="zh">印刷尺寸</span><span class="en" lang="en">Print sizes</span></h3>
-          <p class="zh">A4、A3（300 DPI）、B2（200 DPI）、X 展架 80×200 cm（150 DPI）或自訂尺寸，直式橫式都行，輸出像素自動算好。</p>
-          <p class="en" lang="en">A4, A3 (300 DPI), B2 (200 DPI), X-banner 80×200 cm (150 DPI) or custom; portrait or landscape. Output pixels are worked out for you.</p>
+          <p class="zh">A4、A3（300 DPI）、B2（200 DPI）、X 展架 80×200 cm（150 DPI）或自訂尺寸（公分或英吋與 DPI），直式橫式都行，輸出像素自動算好。</p>
+          <p class="en" lang="en">A4, A3 (300 DPI), B2 (200 DPI), X-banner 80×200 cm (150 DPI), or a custom size in cm or inches with your own DPI; portrait or landscape for every paper size. Output pixels are worked out for you.</p>
         </article>
         <article class="card t2">
           <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5a15 15 0 0 1 5-3"/><path d="M22 8.5A15 15 0 0 0 11 4.6"/><path d="M5 12a10 10 0 0 1 3.5-2.2"/><path d="M19 12a10 10 0 0 0-4.7-2.4"/><path d="M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/><path d="M3 3l18 18"/></svg></div>
@@ -102,14 +125,26 @@
         <article class="card t3">
           <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div>
           <h3><span class="zh">照片與插畫模型</span><span class="en" lang="en">Photo &amp; illustration models</span></h3>
-          <p class="zh">一般照片、插畫動漫各有適合的模型；可存成 PNG（原始畫質）或 JPEG。</p>
-          <p class="en" lang="en">Pick a model for photos or for illustrations and anime; save as PNG (original quality) or JPEG.</p>
+          <p class="zh">一般照片、插畫動漫兩種 AI 模型；存成 PNG 或 JPEG，檔案寫入 DPI 資訊，印刷廠打開就是正確尺寸。</p>
+          <p class="en" lang="en">Two AI models: general photos, and illustration/anime. Save as PNG or JPEG; files carry their DPI, so print shops open them at the right size.</p>
         </article>
         <article class="card">
           <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2v14a2 2 0 0 0 2 2h14"/><path d="M18 22V8a2 2 0 0 0-2-2H2"/></svg></div>
           <h3><span class="zh">裁切與前後對比</span><span class="en" lang="en">Crop &amp; compare</span></h3>
-          <p class="zh">先框選要印出的範圍；完成後一鍵切換處理前後，結果存到相簿。</p>
-          <p class="en" lang="en">Frame exactly what you want to print, then flip between before and after. Results go to your gallery.</p>
+          <p class="zh">先框選要印出的範圍再放大；完成後對照處理前後，結果存到相簿「向素AI」資料夾。</p>
+          <p class="en" lang="en">Crop first: choose exactly what gets printed, then upscale. Compare before and after; results are saved to your gallery (Pictures/向素AI).</p>
+        </article>
+        <article class="card t3">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></div>
+          <h3><span class="zh">背景處理</span><span class="en" lang="en">Works in the background</span></h3>
+          <p class="zh">放大時可以切到其他 App，通知列顯示進度，可隨時取消。</p>
+          <p class="en" lang="en">Switch apps while it runs, with progress and Cancel in the notification.</p>
+        </article>
+        <article class="card t2">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></div>
+          <h3><span class="zh">暗色介面為預設</span><span class="en" lang="en">Dark by default</span></h3>
+          <p class="zh">暗色介面為預設，可在「關於」切換暗色、淺色或跟隨系統。</p>
+          <p class="en" lang="en">Dark theme by default; Light or Follow system in About.</p>
         </article>
       </div>
     </div>
@@ -148,6 +183,18 @@
       </div>
     </div>
   </section>
+
+  <section class="band" id="follow" aria-labelledby="follow-title">
+    <div class="wrap">
+      <div class="follow">
+        <div>
+          <h2 id="follow-title"><span class="zh">最新消息與使用範例，請追蹤 Heartmessy 粉絲專頁</span><span class="en" lang="en">News and examples on the Heartmessy Facebook page</span></h2>
+          <p><span class="zh">新版本消息與印刷範例會發在粉絲專頁。</span><span class="en" lang="en">Release news and print examples are posted there.</span></p>
+        </div>
+        <a class="btn fb" href="https://www.facebook.com/Heartmessy" rel="noopener noreferrer me"><svg class="fb-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 8.5V6.6c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.4-.2-2.4 0-4 1.4-4 4.1v2.4H8v3.4h2.6V22H14V11.9h2.7l.4-3.4z"/></svg><span class="zh">前往粉絲專頁</span><span class="en" lang="en">Visit the page</span></a>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="foot">
@@ -156,6 +203,7 @@
     <nav aria-label="頁尾 Footer">
       <a href="privacy/"><span class="zh">隱私權政策</span><span class="en" lang="en">Privacy Policy</span></a>
       <a href="../" lang="en">Heartmessy</a>
+      <a class="fb-link" href="https://www.facebook.com/Heartmessy" rel="noopener noreferrer me"><svg class="fb-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 8.5V6.6c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.4-.2-2.4 0-4 1.4-4 4.1v2.4H8v3.4h2.6V22H14V11.9h2.7l.4-3.4z"/></svg><span class="zh">Facebook 粉絲專頁</span><span class="en" lang="en">Facebook page</span></a>
       <a href="https://github.com/heartmessy/heartmessy.github.io/issues"><span class="zh">聯絡：GitHub Issues（公開）</span><span class="en" lang="en">Contact: GitHub Issues (public)</span></a>
     </nav>
     <p>© 2026 Heartmessy · <span class="zh">Google Play 免費封閉測試中</span><span class="en" lang="en">Free closed test on Google Play</span></p>
